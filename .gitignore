@@ -1,0 +1,9 @@
+.vs
+*venv
+*~
+*a.out
+
+# Advent of Code puzzle inputs
+input
+input.txt
+inp
